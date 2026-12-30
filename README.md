@@ -1,6 +1,6 @@
 ### Hi, I’m Brendan.
 
-I help companies of all sizes realise their ambitions, in fields as diverse as industrial biotech, synthetic biology, healthcare, GIS and engineering. I want to help build a future that's more exciting than just solving problems.
+I help companies of all sizes realise their ambitions, in fields as diverse as industrial biotech, synthetic biology, healthcare, GIS and engineering.
 
 In a past life I studied cosmology and galaxy formation at the Kavli Institute at MIT, leading the [Caterpillar Project](https://caterpillarproject.org/), and was a contributor to the [Illustris Project](https://www.illustris-project.org/) at the Center for Astrophysics at Harvard University. I then went to San Francisco and built two venture-backed platform biotech companies.
 
@@ -14,4 +14,4 @@ You can find me online via:
 - 🐦 [@brendangriffen](https://twitter.com/brendangriffen)
 - 📬 [contact@grifflabs.dev](mailto:contact+github@grifflabs.dev)
 
-If you'd like to collaborate, reach out at [grifflabs.dev](http://github.com/grifflabsdev).
+I want to help build a future that's more exciting than just solving problems. If you'd like to collaborate, reach out at [grifflabs.dev](http://github.com/grifflabsdev).
