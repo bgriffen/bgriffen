@@ -2,13 +2,9 @@
 
 I build platform tech at the intersection of biology, engineering and computer science.
 
-In a past life I studied cosmology and galaxy formation at the Kavli Institute at MIT, leading the [Caterpillar Project](https://caterpillarproject.org/), and was a contributor to the [Illustris Project](https://www.illustris-project.org/) at the Center for Astrophysics at Harvard University.
+In a past life I studied cosmology and galaxy formation at the Kavli Institute at MIT, leading the [Caterpillar Project](https://caterpillarproject.org/), and was a contributor to the [Illustris Project](https://www.illustris-project.org/) at the Center for Astrophysics at Harvard University. I then went to San Francisco and built two venture-backed platform biotech companies.
 
-I then went to San Francisco and built two venture-backed platform biotech companies.
-
-Today I'm Chief Technology Officer and co-founder of the second, [Dynomics Inc.](https://www.dynomics.com/), a startup focused on reversing heart failure, deploying complex *in silico* and *in vitro* systems.
-
-Alongside that, I build healthcare platforms as GM of AI & Engineering at [Magentus](https://www.magentus.com/).
+Today I'm Chief Technology Officer and co-founder of the second, [Dynomics Inc.](https://www.dynomics.com/), a startup focused on reversing heart failure, deploying complex *in silico* and *in vitro* systems. Alongside that, I build healthcare platforms as GM of AI & Engineering at [Magentus](https://www.magentus.com/).
 
 I'm based between San Francisco and Brisbane, Australia.
 
